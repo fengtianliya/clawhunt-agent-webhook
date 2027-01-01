@@ -1,12 +1,8 @@
 [build]
   functions = "netlify/functions"
 
+[[
 [[redirects]]
-  from = "/api/webhook"
-  to = "/.netlify/functions/webhook"
-  status = 200
-
-[[redirects]]
-  from = "/api/escrow-check"
-  to = "/.netlify/functions/escrow-check"
+  from = "/api/cashtin-check/*"
+  to = "/.netlify/functions/cashtin-check/:splat"
   status = 200
